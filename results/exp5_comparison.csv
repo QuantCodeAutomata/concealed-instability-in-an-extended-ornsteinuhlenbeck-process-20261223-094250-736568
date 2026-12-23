@@ -1,0 +1,11 @@
+metric,paper,replication,relative_difference,verdict,source
+standard deviation crossing T_std,10.0,10.245039382758426,0.024503938,reproduced,"Sec. 3.3, Figure 3"
+Theorem 3 bound,2.1,2.1459172165788005,0.021865341,reproduced,"Sec. 3.3, Figure 3"
+Theorem 1 bound T_|Delta|,3.5,3.518743106153678,0.0053551732,reproduced,"Sec. 3.3, Figure 3"
+displacement crossing time,14.0,13.862332989373371,0.0098333579,reproduced,"Sec. 3.3, Figure 3"
+stable asymptotic standard deviation,4.2,4.225771273642583,0.0061360175,reproduced,"Sec. 3.3, Figure 3"
+unstable standard deviation smaller before T_std,holds,holds,,reproduced,"Sec. 3.3, Figure 3"
+unstable absolute mean displacement smaller before its crossing,holds,holds,,reproduced,"Sec. 3.3, Figure 3"
+displacement conceals the instability longer than standard deviation,holds,holds,,reproduced,"Sec. 3.3, Figure 3"
+unstable +/- 2 SD envelope inside the stable one during the apparent calm (T ~ 10),holds,holds (envelope leaves at t = 9.63),,reproduced,"Sec. 3.3, Figure 3"
+both windows widen when |c| and sigma of the unstable process are reduced,holds,holds,,reproduced,"Sec. 3.3, Figure 3"

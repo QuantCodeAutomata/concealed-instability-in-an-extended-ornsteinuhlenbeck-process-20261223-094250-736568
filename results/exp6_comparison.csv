@@ -1,0 +1,9 @@
+metric,paper,replication,relative_difference,verdict,source
+stable: D = sigma/(|b| sqrt(2c)),holds,holds (largest relative error 4.7e-14),,reproduced,Sec. 3.1
+unstable: D = sigma/(|x0-b| sqrt(-2c)),holds,holds (largest relative error 1.9e-13),,reproduced,Sec. 3.1
+stable: small |c| gives large asymptotic dispersion,holds,holds (log-log slope -0.500),,reproduced,Sec. 3.1
+unstable: small |c| gives large asymptotic dispersion,holds,holds (log-log slope -0.500),,reproduced,Sec. 3.1
+dispersion vanishes as |c| grows,holds,holds (D proportional to |c|^-0.5 up to |c| = 10000),,reproduced,Sec. 3.1
+unstable: smaller |x0 - b| gives greater asymptotic dispersion,holds,holds (log-log slope -1.000),,reproduced,Sec. 3.1
+limit not finite for stable b = 0 and unstable x0 = b,holds,holds,,reproduced,Sec. 3.1
+simulated D(t) agrees with eq. (24),holds,holds (largest |z| 1.42),,reproduced,eq. (24)

@@ -1,0 +1,7 @@
+metric,paper,replication,relative_difference,verdict,source
+"ensemble mean at final time, c = -0.02",-5.5,-5.6470423326950145,0.02673497,reproduced,Figure 1 (plot)
+"ensemble mean at final time, c = -0.05",-15.0,-13.54982860036669,0.096678093,reproduced,Figure 1 (plot)
+barely negative c: paths close to the c = 0 paths up to t = 10 (RMS ratio < 0.25),holds,holds (ratio 0.082),,reproduced,Sec. 3.3
+more negative c gives the stronger divergence of the ensemble mean,holds,holds,,reproduced,Figure 1
+stable paths oscillate around the equilibrium 0,holds,holds,,reproduced,Figure 1
+slightly negative c: smaller initial absolute mean displacement than positive c,holds,holds,,reproduced,"Sec. 3.3, Theorem 1"

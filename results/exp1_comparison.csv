@@ -1,0 +1,9 @@
+metric,paper,replication,relative_difference,verdict,source
+"E[x_t] = b + (x0-b)exp(-ct), stable",holds,holds,,reproduced,eq. (19)
+"Var(x_t) = sigma^2/(2c) (1-exp(-2ct)), stable",holds,holds,,reproduced,eqs. (20)-(21)
+"E[x_t] = b + (x0-b)exp(-ct), critical",holds,holds,,reproduced,eq. (19)
+"Var(x_t) = sigma^2/(2c) (1-exp(-2ct)), critical",holds,holds,,reproduced,eqs. (20)-(21)
+"E[x_t] = b + (x0-b)exp(-ct), unstable",holds,holds,,reproduced,eq. (19)
+"Var(x_t) = sigma^2/(2c) (1-exp(-2ct)), unstable",holds,holds,,reproduced,eqs. (20)-(21)
+E[x_t - x0] = (b-x0)(1-exp(-ct)),holds,holds,,reproduced,eq. (22)
+Lipschitz condition holds with L = |c|,holds,holds,,reproduced,eqs. (10)-(11)

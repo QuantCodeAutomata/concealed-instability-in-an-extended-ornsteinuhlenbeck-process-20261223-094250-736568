@@ -1,0 +1,3 @@
+c,sigma,c_hat,sigma_hat,f0,f_prime0_numerical,f_prime0_analytical,max_f_on_bound_interval,bound,crossing_time,crossing_over_bound
+0.3,1,-0.05,0.3,0,-0.9099997,-0.91,0,3.4399223,10.467519,3.0429523
+0.3,1,-0.05,0.15,0,-0.9774997,-0.9775,0,5.4203428,21.291107,3.928

@@ -1,0 +1,3 @@
+process,n_paths,rms_deviation_from_b_calm,max_abs_calm,rms_deviation_from_b_after,max_abs_after
+stable,9,4.5368972,14.259176,4.3248142,16.017061
+unstable,11,3.4139253,10.699941,17.659259,98.087792

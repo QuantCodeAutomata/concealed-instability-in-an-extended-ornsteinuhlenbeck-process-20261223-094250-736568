@@ -1,0 +1,4 @@
+t,c_min,c_max,max_increment_in_c,strictly_decreasing
+1,-0.1,0.5,-0.00052880359,True
+10,-0.1,0.5,-0.0020029981,True
+30,-0.1,0.5,-0.002004008,True

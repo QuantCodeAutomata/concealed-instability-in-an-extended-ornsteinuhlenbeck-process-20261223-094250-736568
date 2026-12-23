@@ -1,0 +1,5 @@
+c,sigma,n_paths,max_rel_error_var,max_abs_z_var,simulated_crossing_time,simulated_always_above_stable
+0.3,1,100000,0.015255124,3.4111324,,
+-0.05,1,100000,0.0085509025,1.9120304,0.05,True
+-0.05,0.3,100000,0.010069485,2.251594,10.5,False
+-0.05,0.15,100000,0.01073433,2.4002572,21.3,False

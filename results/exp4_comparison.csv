@@ -1,0 +1,15 @@
+metric,paper,replication,relative_difference,verdict,source
+"variance crossing time, sigma_hat = 0.3",10.5,10.46751944465725,0.0030933862,reproduced,"Sec. 3.3, Figure 2(d)"
+"variance crossing time, sigma_hat = 0.15",21.0,21.291106566604846,0.013862217,reproduced,"Sec. 3.3, Figure 2(d)"
+"unstable variance at t = 3, sigma = 1",3.0,3.498588075760032,0.16619603,partially reproduced,Figure 2(c) (plot)
+"unstable variance at t = 8, sigma = 1",12.0,12.255409284924676,0.021284107,reproduced,Figure 2(c) (plot)
+"unstable variance at t = 15, sigma = 1",35.0,34.81689070338065,0.0052316942,reproduced,Figure 2(c) (plot)
+"stable variance plateau, c = 0.3, sigma = 1",1.6,1.6666666666666667,0.041666667,reproduced,"Sec. 3.3, Figure 2(d) (plot)"
+equal sigma: stable variance <= unstable variance for all t,holds,holds,,reproduced,Theorem 2
+variance strictly decreasing in c at common sigma,holds,holds,,reproduced,"Sec. 3.2, eq. (21)"
+lower sigma_hat: f(0) = 0 and f'(0) < 0,holds,holds,,reproduced,Theorem 3
+variance crossing later than the guaranteed bound,holds,"holds (bounds 3.44, 5.42)",,reproduced,Theorem 3
+concealment window grows without limit as sigma_hat -> 0,holds,holds,,reproduced,Theorem 3
+simulated ensemble: equal sigma gives larger unstable variance at every step,holds,holds,,reproduced,Theorem 2
+"simulated variance crossing time, sigma_hat = 0.3",10.5,10.5,0,reproduced,Sec. 3.3
+concealment is finite under both measures,holds,holds,,reproduced,Sec. 3.2
