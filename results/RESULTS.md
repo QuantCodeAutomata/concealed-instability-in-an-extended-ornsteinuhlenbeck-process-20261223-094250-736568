@@ -66,6 +66,7 @@ Files: `exp3_comparison.csv`, `exp3_theorem1.csv`, `exp3_bound_limit.csv`,
 | Unstable displacement at t = 10, c = −0.05 (plot) | 0.15 | 0.162 | reproduced |
 | Unstable displacement at t = 20 (plot) | 0.40 | 0.430 | reproduced |
 | Unstable displacement at t = 40 (plot) | 1.50 | 1.597 | reproduced |
+| Unstable displacement at t = 60, c = −0.02 (plot) | 0.6 | 0.580 | reproduced |
 | Unstable ≤ stable displacement on [0, bound] | holds | holds | reproduced |
 | Curves cross much later than the bound | holds | t = 13.70 and 34.66 (2.7 and 4.1 times the bound) | reproduced |
 | Bound and crossing time grow without limit as the unstable rate tends to 0 | holds | holds | reproduced |

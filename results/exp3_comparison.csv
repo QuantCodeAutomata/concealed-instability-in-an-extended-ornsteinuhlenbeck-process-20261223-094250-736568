@@ -1,9 +1,10 @@
 metric,paper,replication,relative_difference,verdict,source
-"Theorem 1 bound, c~ = 0.05",5.1,5.119312769223015,0.0037868175,reproduced,Sec. 3.3
+"Theorem 1 bound, c~ = 0.05",5.1,5.119312769223014,0.0037868175,reproduced,Sec. 3.3
 "Theorem 1 bound, c~ = 0.02",8.5,8.462656878444406,0.0043933084,reproduced,Sec. 3.3
 "unstable displacement at t = 10, c = -0.05",0.15,0.16218031767503205,0.081202118,reproduced,Figure 2(b) (plot)
 "unstable displacement at t = 20, c = -0.05",0.4,0.42957045711476133,0.073926143,reproduced,Figure 2(b) (plot)
 "unstable displacement at t = 40, c = -0.05",1.5,1.5972640247326626,0.064842683,reproduced,Figure 2(b) (plot)
+"unstable displacement at t = 60, c = -0.02",0.6,0.5800292306841368,0.033284616,reproduced,Figure 2(b) (plot)
 "unstable displacement <= stable displacement on [0, bound]",holds,holds,,reproduced,Theorem 1
 the curves cross much later than the bound,holds,"holds (crossing/bound 2.68, 4.10)",,reproduced,"Sec. 3.2, Figure 2(b)"
 bound and crossing time grow without limit as c~ -> 0+,holds,holds,,reproduced,Theorem 1

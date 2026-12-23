@@ -17,6 +17,8 @@ from src import concealment, config, ou_process, reporting, schemes
 PAPER_BOUNDS = {0.05: 5.1, 0.02: 8.5}
 # Unstable displacement for c = -0.05 read from Figure 2(b), keyed by t.
 PAPER_DISPLACEMENT = {10.0: 0.15, 20.0: 0.40, 40.0: 1.50}
+# Unstable displacement for c = -0.02, read from Figure 2(b): (t, value).
+PAPER_DISPLACEMENT_SLOW = (60.0, 0.6)
 
 
 def displacement(t: np.ndarray | float, c: float) -> np.ndarray:
@@ -153,6 +155,11 @@ def comparison_table(
             float(displacement(t, -c_tilde)), "Figure 2(b) (plot)")
         for t, paper in PAPER_DISPLACEMENT.items()
     ]
+    t_slow, paper_slow = PAPER_DISPLACEMENT_SLOW
+    c_slow = config.EXP3_C_TILDE_VALUES[1]
+    rows.append(reporting.numeric_row(
+        f"unstable displacement at t = {t_slow:g}, c = -{c_slow:g}", paper_slow,
+        float(displacement(t_slow, -c_slow)), "Figure 2(b) (plot)"))
     rows.append(reporting.claim_row(
         "unstable displacement <= stable displacement on [0, bound]",
         bool((theorem.max_g_on_bound_interval <= 0).all()), "Theorem 1"))
